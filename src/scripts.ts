@@ -168,6 +168,7 @@ document.addEventListener("DOMContentLoaded", () => {
       score.incorrect = 0;
       scoreCorrectEl.textContent = score.correct.toString();
       scoreIncorrectEl.textContent = score.incorrect.toString();
+      chrome.storage.local.set({ score });
     }
   });
 

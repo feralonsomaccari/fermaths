@@ -1,12 +1,18 @@
 {
   "manifest_version": 3,
   "name": "fermaths",
-  "version": "1.0",
-  "description": "Simple math plugging to practice maths",
+  "version": "1.1",
+  "description": "Simple math plugin to practice maths",
   "permissions": ["storage"],
   "action": {
     "default_popup": "index.html"
   },
-  "host_permissions": ["<all_urls>"]
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+4",
+        "mac": "MacCtrl+4"
+      }
+    }
+  }
 }
-

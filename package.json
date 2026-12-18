@@ -1,5 +1,12 @@
 {
+  "name": "fermaths",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
   "devDependencies": {
-    "@types/chrome": "^0.0.284"
+    "@types/chrome": "^0.0.284",
+    "typescript": "^5.7.0"
   }
 }
